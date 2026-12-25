@@ -1,3 +1,7 @@
+> [!IMPORTANT]
+> **This project has moved to [YashasVM/HOLEN](https://github.com/YashasVM/HOLEN).**
+> Active development now happens in the main [HOLEN repository](https://github.com/YashasVM/HOLEN).
+
 # HOLEN DL
 
 The terminal downloader in the [Holen suite](https://github.com/YashasVM/HOLEN).
